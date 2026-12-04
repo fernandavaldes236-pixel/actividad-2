@@ -1,0 +1,1 @@
+Abre index.html para recorrer toda la Actividad 2 en una sola página. Los estilos originales de cada ejercicio están integrados y aislados por sección. Las imágenes y videos están reunidos en recursos/. El archivo GP-CSS-03 duplicado en el ZIP original se incluyó una sola vez.
